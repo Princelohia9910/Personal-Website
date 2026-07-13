@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Lohia — Software Engineer & Builder</title>
+    <meta name="description" content="Prince Lohia: Software Engineer, AI Systems Builder, and indie founder. Building Contract Shield, Saman Log, and Apex Hour.">
+    <meta name="author" content="Prince Lohia">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Prince Lohia — Software Engineer & Builder">
+    <meta property="og:description" content="Software Engineer and indie founder building AI-powered products.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts: General Sans + Satoshi from Fontshare -->
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=satoshi@400,500,600,700&display=swap" rel="stylesheet">
+    
+    <!-- JetBrains Mono for code/mono elements -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">Prince Lohia</a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="mailto:princelohia9910@gmail.com" class="nav-cta">
+                Say Hello
+                <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-text">
+                    <p class="hero-greeting">
+                        <span class="wave">👋</span>
+                        Hi, I'm Prince
+                    </p>
+                    <h1 class="hero-name">I design & build<br>software that<br>solves real problems.</h1>
+                    <p class="hero-tagline">Full-stack engineer and indie founder based in Delhi. I build AI-powered products, Android apps, and web platforms — from zero to production.</p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            View Projects
+                            <i data-lucide="arrow-down" class="btn-icon"></i>
+                        </a>
+                        <a href="https://github.com/princelohia9910" target="_blank" rel="noopener" class="btn btn-secondary">
+                            GitHub
+                            <i data-lucide="github" class="btn-icon"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <img 
+                        src="assets/profile.png" 
+                        alt="Prince Lohia — Software Engineer" 
+                        class="hero-photo"
+                        width="340" 
+                        height="340"
+                        loading="eager"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section class="section" id="about">
+            <div class="container">
+                <span class="section-label reveal">About Me</span>
+                <h2 class="section-title reveal">A builder who ships.</h2>
+                
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <p>I'm a Computer Science undergrad in Delhi who spends most of his time building products rather than just studying about them. I believe the best way to learn programming is to ship real software to real users.</p>
+                        <p>My current focus is on AI-powered tools and Android-native applications. I've designed and deployed two production apps — <strong>Contract Shield</strong> (AI legal analysis) and <strong>Saman Log</strong> (offline inventory management) — and I'm building <strong>Apex Hour</strong>, a brutalist productivity system.</p>
+                        <p>I work across the full stack: Kotlin for Android & KMP, TypeScript for web, Python for backend, and the Gemini API for AI features. I'm especially interested in building products that leverage AI as infrastructure, not just a chatbot layer.</p>
+                    </div>
+
+                    <div class="about-stats reveal">
+                        <div class="stat-card">
+                            <div class="stat-value">3</div>
+                            <div class="stat-label">Products Built</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">2</div>
+                            <div class="stat-label">Live in Production</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">4+</div>
+                            <div class="stat-label">Languages</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">Delhi</div>
+                            <div class="stat-label">Based in India</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <section class="section" id="projects">
+            <div class="container">
+                <span class="section-label reveal">Projects</span>
+                <h2 class="section-title reveal">What I've built.</h2>
+                <p class="section-subtitle reveal">Real products, deployed to real users. Each one taught me something frameworks and textbooks never could.</p>
+
+                <div class="projects-grid">
+                    <!-- Featured: Contract Shield -->
+                    <div class="project-card featured reveal">
+                        <div class="project-card-body">
+                            <span class="project-number">01</span>
+                            <h3 class="project-name">Contract Shield</h3>
+                            <p class="project-desc">AI-powered legal risk analysis for founders and freelancers. Upload any contract and get actionable insights grounded in Indian law — no lawyer required for the first pass.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Gemini Pro</span>
+                                <span class="project-tag">Firebase</span>
+                                <span class="project-tag">Vite</span>
+                                <span class="project-tag">Cloud Functions</span>
+                            </div>
+                            <a href="https://contractshield.in" target="_blank" rel="noopener" class="project-link">
+                                Visit contractshield.in
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                            </a>
+                        </div>
+                        <div class="project-card-visual">
+                            <img src="assets/contract_shield.png" alt="Contract Shield — AI Legal Analysis Dashboard" loading="lazy">
+                        </div>
+                    </div>
+
+                    <!-- Secondary Projects -->
+                    <div class="projects-secondary">
+                        <!-- Saman Log -->
+                        <div class="project-card secondary reveal">
+                            <div class="project-card-visual">
+                                <img src="assets/saman_log.png" alt="Saman Log — Inventory Management App" loading="lazy">
+                            </div>
+                            <div class="project-card-body">
+                                <span class="project-number">02</span>
+                                <h3 class="project-name">Saman Log</h3>
+                                <p class="project-desc">Offline-first inventory & barcode management built for Indian retailers. Maximum three taps per core action.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Kotlin</span>
+                                    <span class="project-tag">Room DB</span>
+                                    <span class="project-tag">MVVM</span>
+                                </div>
+                                <a href="#" class="project-link">
+                                    View on Play Store
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Apex Hour -->
+                        <div class="project-card secondary reveal">
+                            <div class="project-card-visual">
+                                <img src="assets/apex_art.png" alt="Apex Hour — Productivity System" loading="lazy">
+                            </div>
+                            <div class="project-card-body">
+                                <span class="project-number">03</span>
+                                <h3 class="project-name">Apex Hour</h3>
+                                <p class="project-desc">A brutalist productivity timer and habit tracker. Survives device reboots and Android Doze Mode.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Android SDK</span>
+                                    <span class="project-tag">WorkManager</span>
+                                    <span class="project-tag">Kotlin</span>
+                                </div>
+                                <a href="#" class="project-link">
+                                    Coming Soon
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TECH STACK — BENTO GRID ===== -->
+        <section class="section" id="stack">
+            <div class="container">
+                <span class="section-label reveal">Tech Stack</span>
+                <h2 class="section-title reveal">Tools I work with.</h2>
+                <p class="section-subtitle reveal">Built for durability — from offline-first SQLite databases to globally distributed cloud functions.</p>
+
+                <div class="bento-grid">
+                    <div class="bento-cell span-2 reveal">
+                        <div class="bento-icon">
+                            <i data-lucide="smartphone"></i>
+                        </div>
+                        <div class="bento-title">Kotlin & KMP</div>
+                        <div class="bento-desc">Primary language for Android native apps and Kotlin Multiplatform. MVVM, Compose, Coroutines.</div>
+                    </div>
+                    <div class="bento-cell reveal">
+                        <div class="bento-icon">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <div class="bento-title">TypeScript</div>
+                        <div class="bento-desc">Web frontends, Cloud Functions, and API layers.</div>
+                    </div>
+                    <div class="bento-cell reveal">
+                        <div class="bento-icon">
+                            <i data-lucide="terminal"></i>
+                        </div>
+                        <div class="bento-title">Python</div>
+                        <div class="bento-desc">Backend scripting, web scraping, and data pipelines.</div>
+                    </div>
+                    <div class="bento-cell span-2 reveal">
+                        <div class="bento-icon">
+                            <i data-lucide="sparkles"></i>
+                        </div>
+                        <div class="bento-title">Gemini API</div>
+                        <div class="bento-desc">AI infrastructure powering Contract Shield. Grounding, structured output, and multi-modal analysis.</div>
+                    </div>
+                    <div class="bento-cell reveal">
+                        <div class="bento-icon">
+                            <i data-lucide="flame"></i>
+                        </div>
+                        <div class="bento-title">Firebase</div>
+                        <div class="bento-desc">Auth, Firestore, Hosting, and Cloud Functions.</div>
+                    </div>
+                    <div class="bento-cell reveal">
+                        <div class="bento-icon">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <div class="bento-title">Vite</div>
+                        <div class="bento-desc">Lightning-fast builds for web projects.</div>
+                    </div>
+                    <div class="bento-cell reveal">
+                        <div class="bento-icon">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <div class="bento-title">Room / SQLite</div>
+                        <div class="bento-desc">Offline-first data persistence for Android.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <h2 class="contact-title">Let's build something together.</h2>
+                    <p class="contact-desc">Whether it's a project collaboration, a freelance opportunity, or just a conversation about code — I'm always open to connecting.</p>
+                    
+                    <div class="contact-actions">
+                        <a href="mailto:princelohia9910@gmail.com" class="btn-contact btn-contact-primary">
+                            <i data-lucide="mail" style="width:16px;height:16px;"></i>
+                            Send Email
+                        </a>
+                        <a href="https://www.linkedin.com/in/princelohia9910/" target="_blank" rel="noopener" class="btn-contact btn-contact-outline">
+                            <i data-lucide="linkedin" style="width:16px;height:16px;"></i>
+                            LinkedIn
+                        </a>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/princelohia9910" target="_blank" rel="noopener" class="social-link">
+                            <i data-lucide="github" style="width:16px;height:16px;"></i>
+                            GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/princelohia9910/" target="_blank" rel="noopener" class="social-link">
+                            <i data-lucide="linkedin" style="width:16px;height:16px;"></i>
+                            LinkedIn
+                        </a>
+                        <a href="mailto:princelohia9910@gmail.com" class="social-link">
+                            <i data-lucide="mail" style="width:16px;height:16px;"></i>
+                            Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">&copy; 2026 Prince Lohia. All rights reserved.</p>
+            <p class="footer-credit">
+                Built with
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                and code.
+            </p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
@@ -31,7 +30,7 @@ const CoreCompetencies = () => {
   ];
 
   return (
-    <section className="w-full flex flex-col gap-12" id="services">
+    <section className="w-full flex flex-col gap-12 scroll-mt-28" id="services">
       <div className="flex flex-col gap-4">
         <span className="inline-block bg-neo-black text-neo-white px-4 py-2 font-bold uppercase w-fit brutal-border">Core Skills</span>
         <h2 className="font-display font-black text-5xl md:text-7xl uppercase tracking-tighter">

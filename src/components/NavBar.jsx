@@ -1,6 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ArrowRight } from 'lucide-react';
+import Logo from './Logo';
 
 const NavBar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -16,7 +17,6 @@ const NavBar = () => {
     { name: 'About', href: '#about', color: 'hover:bg-neo-yellow' },
     { name: 'Services', href: '#services', color: 'hover:bg-neo-blue' },
     { name: 'Projects', href: '#projects', color: 'hover:bg-neo-pink' },
-    { name: 'Pricing', href: '#pricing', color: 'hover:bg-neo-yellow' },
   ];
 
   return (
@@ -27,29 +27,7 @@ const NavBar = () => {
           style={{ boxShadow: 'var(--shadow-brutal)' }}
         >
           <div className="flex items-center gap-4 font-display font-bold text-2xl tracking-tighter uppercase select-none">
-            {/* Custom Neo-Brutalist Option A Monogram Logo */}
-            <div className="relative w-8 h-8 mr-1">
-              {/* L box (cyan) */}
-              <motion.div 
-                className="absolute bottom-0 right-0 w-6 h-6 bg-neo-blue brutal-border-sm flex items-center justify-center font-display font-black text-neo-black text-xs"
-                style={{ boxShadow: '1px 1px 0px 0px rgba(10,10,10,1)' }}
-                animate={{ rotate: [0, -5, 0] }}
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                whileHover={{ scale: 1.1, rotate: 0 }}
-              >
-                L
-              </motion.div>
-              {/* P box (yellow) */}
-              <motion.div 
-                className="absolute top-0 left-0 w-6 h-6 bg-neo-yellow brutal-border-sm flex items-center justify-center font-display font-black text-neo-black text-xs"
-                style={{ boxShadow: '1px 1px 0px 0px rgba(10,10,10,1)' }}
-                animate={{ rotate: [0, 5, 0] }}
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
-                whileHover={{ scale: 1.1, rotate: 0 }}
-              >
-                P
-              </motion.div>
-            </div>
+            <Logo />
             <span>PRINCE</span>
           </div>
 
@@ -64,19 +42,21 @@ const NavBar = () => {
           </ul>
 
           <div className="flex items-center gap-4">
-            <motion.button 
+            <motion.a 
+              href="#contact"
               whileHover={{ scale: 1.05, x: -2, y: -2, boxShadow: 'var(--shadow-brutal-hover)' }}
               whileTap={{ scale: 0.95, x: 2, y: 2, boxShadow: '0px 0px 0px 0px rgba(10,10,10,1)' }}
-              className="hidden md:flex items-center gap-2 bg-neo-yellow brutal-border px-4 lg:px-6 py-2 font-bold uppercase text-sm whitespace-nowrap transition-transform"
+              className="hidden md:flex items-center gap-2 bg-neo-yellow brutal-border px-4 lg:px-6 py-2 font-bold uppercase text-sm whitespace-nowrap transition-transform cursor-pointer"
               style={{ boxShadow: 'var(--shadow-brutal-button)' }}
             >
               Let's Talk <ArrowRight size={16} strokeWidth={3} />
-            </motion.button>
+            </motion.a>
             
             <button 
               className="md:hidden bg-neo-blue brutal-border p-2 transition-transform active:translate-y-1 active:translate-x-1"
               style={{ boxShadow: 'var(--shadow-brutal-button)' }}
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-label="Toggle menu"
             >
               {mobileMenuOpen ? <X strokeWidth={3} /> : <Menu strokeWidth={3} />}
             </button>
@@ -107,9 +87,13 @@ const NavBar = () => {
                 </li>
               ))}
               <li>
-                <button className="w-full mt-4 flex justify-center items-center gap-2 bg-neo-yellow brutal-border py-4 font-bold uppercase text-xl active:translate-y-1 active:translate-x-1 transition-transform">
+                <a 
+                  href="#contact"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="w-full mt-4 flex justify-center items-center gap-2 bg-neo-yellow brutal-border py-4 font-bold uppercase text-xl active:translate-y-1 active:translate-x-1 transition-transform text-center cursor-pointer"
+                >
                   Let's Talk <ArrowRight strokeWidth={3} />
-                </button>
+                </a>
               </li>
             </ul>
           </motion.div>

@@ -1,10 +1,10 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Mail } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import Logo from './Logo';
 
 const FooterCTA = () => {
   return (
-    <footer className="w-full bg-neo-black text-neo-white pt-24 pb-12 px-4 sm:px-8 mt-20 relative overflow-hidden border-t-8 border-neo-black">
+    <footer id="contact" className="w-full bg-neo-black text-neo-white pt-24 pb-12 px-4 sm:px-8 mt-20 relative overflow-hidden border-t-8 border-neo-black">
       <div className="max-w-7xl mx-auto flex flex-col items-center text-center gap-12 relative z-10">
         
         <div className="flex flex-col gap-6 items-center">
@@ -36,11 +36,7 @@ const FooterCTA = () => {
 
         <div className="w-full flex flex-col md:flex-row justify-between items-center gap-6 font-bold uppercase text-sm">
           <div className="flex items-center gap-4 select-none">
-            {/* Custom Neo-Brutalist Option A Monogram Logo (Footer Version) */}
-            <div className="relative w-8 h-8 mr-1">
-              <div className="absolute bottom-0 right-0 w-6 h-6 bg-neo-blue brutal-border-sm flex items-center justify-center font-display font-black text-neo-black text-xs" style={{ boxShadow: '1px 1px 0px 0px rgba(10,10,10,1)' }}>L</div>
-              <div className="absolute top-0 left-0 w-6 h-6 bg-neo-yellow brutal-border-sm flex items-center justify-center font-display font-black text-neo-black text-xs" style={{ boxShadow: '1px 1px 0px 0px rgba(10,10,10,1)' }}>P</div>
-            </div>
+            <Logo />
             <p>© {new Date().getFullYear()} Prince Lohia. All rights reserved.</p>
           </div>
           

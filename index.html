@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     
     <!-- Primary SEO Metadata -->
     <title>Prince Lohia | Full-Stack Developer & AI Systems Architect</title>
@@ -34,48 +36,143 @@
     <meta name="twitter:description" content="Developer portfolio of Prince Lohia—builder of Contract Shield, native Android apps, and high-performance AI engines." />
     <meta name="twitter:image" content="https://princelohia.dev/og-image.png" />
 
-    <!-- Structured Data (JSON-LD Person Schema) -->
+    <!-- Advanced Structured Data (JSON-LD for GEO & SEO) -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Prince Lohia",
-        "url": "https://princelohia.dev/",
-        "image": "https://princelohia.dev/og-image.png",
-        "sameAs": [
-          "https://www.linkedin.com/in/princelohia9910/",
-          "https://github.com/princelohia9910"
-        ],
-        "jobTitle": "Full-Stack Developer & AI Systems Architect",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Contract Shield",
-          "url": "https://contractshield.in/"
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "name": "Prince Lohia",
+          "url": "https://princelohia.dev/",
+          "image": "https://princelohia.dev/og-image.png",
+          "sameAs": [
+            "https://www.linkedin.com/in/princelohia9910/",
+            "https://github.com/princelohia9910"
+          ],
+          "jobTitle": "Full-Stack Developer & AI Systems Architect",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Contract Shield",
+            "url": "https://contractshield.in/"
+          },
+          "alumniOf": {
+            "@type": "EducationalOrganization",
+            "name": "University School of Automation and Robotics"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Delhi",
+            "addressRegion": "DL",
+            "addressCountry": "IN"
+          },
+          "knowsAbout": [
+            "Android SDK",
+            "Kotlin",
+            "Jetpack Compose",
+            "React",
+            "Node.js",
+            "AI Systems Architecture",
+            "Vite",
+            "Firebase Cloud Functions"
+          ]
         },
-        "alumniOf": {
-          "@type": "EducationalOrganization",
-          "name": "University School of Automation and Robotics"
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you design and develop?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, I handle both. I design in Figma and develop using React/Next.js for web or Kotlin for Android. I ensure pixel-perfect implementation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is your typical timeline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For an MVP or standard landing page, it usually takes 2-4 weeks. Complex full-stack apps or native Android apps take 1-3 months depending on scope."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with agencies?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. I offer white-label development and design services for agencies that need a reliable, high-end technical partner."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if I only need design?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "That works too. We can stick to Figma, creating a robust design system and prototypes that you can hand off to your own dev team."
+              }
+            }
+          ]
         },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Delhi",
-          "addressRegion": "DL",
-          "addressCountry": "IN"
-        },
-        "knowsAbout": [
-          "Android SDK",
-          "Kotlin",
-          "Jetpack Compose",
-          "React",
-          "Node.js",
-          "AI Systems Architecture",
-          "Vite",
-          "Firebase Cloud Functions"
-        ]
-      }
+        {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          "name": "Projects Built by Prince Lohia",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Geo Analyzer (LLMSEO)",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web",
+                "url": "https://llmseo.live/",
+                "description": "An AI SEO analytics tool tracking brand visibility across ChatGPT, Claude, and Gemini."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Contract Shield",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web",
+                "url": "https://contractshield.in/",
+                "description": "AI-powered legal tech platform for Indian founders to analyze contracts and flag liabilities."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Saman Log",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Android",
+                "url": "https://play.google.com/store/apps/details?id=com.princelohia.inventorysales",
+                "description": "Modern, offline-first Android inventory and sales ledger for Indian shopkeepers."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "Apex Hour",
+                "applicationCategory": "ProductivityApplication",
+                "operatingSystem": "Android",
+                "url": "https://play.google.com/store/apps/details?id=com.princelohia.nexustrack",
+                "description": "Privacy-first automated productivity tracker using Android Accessibility stats."
+              }
+            }
+          ]
+        }
+      ]
     </script>
   </head>
-  <body>
+  <body class="overflow-x-hidden">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

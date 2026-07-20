@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OG Image Template</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            width: 1200px;
+            height: 630px;
+            background-color: #F4F4F0;
+            /* Neobrutalist Grid Background */
+            background-image: 
+                linear-gradient(to right, rgba(10, 10, 10, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(10, 10, 10, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            font-family: 'Space Grotesk', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Abstract Brutalist Shapes */
+        .shape-star {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            background-color: #FF5757;
+            border: 6px solid #0A0A0A;
+            box-shadow: 6px 6px 0px #0A0A0A;
+            top: 40px;
+            right: 80px;
+            transform: rotate(15deg);
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+        }
+
+        .shape-circle {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background-color: #5CE1E6;
+            border: 6px solid #0A0A0A;
+            border-radius: 50%;
+            box-shadow: 6px 6px 0px #0A0A0A;
+            bottom: 60px;
+            left: 80px;
+            transform: rotate(-10deg);
+        }
+
+        /* Card Container */
+        .brutal-card {
+            background-color: #FFFFFF;
+            border: 8px solid #0A0A0A;
+            box-shadow: 16px 16px 0px #0A0A0A;
+            width: 1040px;
+            height: 490px;
+            padding: 50px 60px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        /* Tag Badge */
+        .tag-badge {
+            background-color: #5CE1E6;
+            color: #0A0A0A;
+            border: 4px solid #0A0A0A;
+            box-shadow: 4px 4px 0px #0A0A0A;
+            padding: 8px 20px;
+            font-size: 20px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: inline-block;
+            margin-bottom: 28px;
+            transform: rotate(-2deg);
+        }
+
+        /* Details */
+        .info {
+            max-width: 580px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        h1 {
+            font-size: 72px;
+            font-weight: 800;
+            color: #0A0A0A;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #4A4A4A;
+            line-height: 1.3;
+        }
+
+        .highlight-blue {
+            background-color: #5CE1E6;
+            color: #0A0A0A;
+            padding: 0 8px;
+            border: 3px solid #0A0A0A;
+            display: inline-block;
+            transform: rotate(1deg);
+        }
+
+        .highlight-yellow {
+            background-color: #FFDE59;
+            color: #0A0A0A;
+            padding: 0 8px;
+            border: 3px solid #0A0A0A;
+            display: inline-block;
+            transform: rotate(-1deg);
+            margin-left: 5px;
+        }
+
+        /* Large Logo Panel */
+        .logo-panel {
+            width: 260px;
+            height: 260px;
+            background-color: #FFDE59;
+            border: 8px solid #0A0A0A;
+            box-shadow: 10px 10px 0px #0A0A0A;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform: rotate(3deg);
+            position: relative;
+        }
+
+        .logo-panel svg {
+            width: 160px;
+            height: 160px;
+        }
+
+        /* Domain Footer tag */
+        .domain-tag {
+            position: absolute;
+            bottom: -30px;
+            right: 40px;
+            background-color: #FF5757;
+            color: #FFFFFF;
+            border: 4px solid #0A0A0A;
+            box-shadow: 4px 4px 0px #0A0A0A;
+            padding: 8px 24px;
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 0.02em;
+            transform: rotate(-1deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="shape-star"></div>
+    <div class="shape-circle"></div>
+
+    <div class="brutal-card">
+        <div class="info">
+            <div class="tag-badge">PORTFOLIO</div>
+            <h1>Prince Lohia</h1>
+            <h2>
+                Full-Stack Developer &amp; 
+                <span class="highlight-blue">AI Architect</span> 
+                building 
+                <span class="highlight-yellow">Contract Shield</span>
+            </h2>
+        </div>
+        
+        <div class="logo-panel">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+                <!-- Inner design matching favicon exactly -->
+                <path d="M 32 25 L 32 75 M 32 25 L 62 25 C 75 25 82 32 82 45 C 82 58 75 65 62 65 L 32 65" fill="none" stroke="#0A0A0A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="68" cy="75" r="5" fill="#0A0A0A" />
+            </svg>
+        </div>
+
+        <div class="domain-tag">princelohia.dev</div>
+    </div>
+</body>
+</html>

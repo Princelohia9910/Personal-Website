@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus } from 'lucide-react';
 
@@ -7,25 +7,25 @@ const FAQ = () => {
 
   const faqs = [
     {
-      question: 'Do you design and develop?',
-      answer: 'Yes, I handle both. I design in Figma and develop using React/Next.js for web or Kotlin for Android. I ensure pixel-perfect implementation.'
+      question: 'Who are you and what do you do?',
+      answer: 'I am a product-minded developer specializing in building premium, responsive web applications (React, Next.js, Tailwind CSS) and privacy-first, offline-first Android apps (Kotlin, Jetpack Compose, Room DB).'
     },
     {
-      question: 'What is your typical timeline?',
-      answer: 'For an MVP or standard landing page, it usually takes 2-4 weeks. Complex full-stack apps or native Android apps take 1-3 months depending on scope.'
+      question: 'What is your preferred technology stack?',
+      answer: 'For web apps, I build with React, TypeScript, and Tailwind CSS. For Android applications, I write native Kotlin using Jetpack Compose, Room DB, Hilt DI, and WorkManager under clean MVVM architecture.'
     },
     {
-      question: 'Do you work with agencies?',
-      answer: 'Absolutely. I offer white-label development and design services for agencies that need a reliable, high-end technical partner.'
+      question: 'Are your projects open source?',
+      answer: 'Yes! Most of my personal projects (like Saman Log and Apex Hour) are open source or source-available. I build them with a strong focus on absolute data privacy, performance optimizations, and neat user interfaces.'
     },
     {
-      question: 'What if I only need design?',
-      answer: 'That works too. We can stick to Figma, creating a robust design system and prototypes that you can hand off to your own dev team.'
+      question: 'How can we collaborate or get in touch?',
+      answer: 'If you want to work on a product together, contribute to my open-source repos, or are looking to hire a full-stack co-founder, feel free to reach out via my email or social links below!'
     }
   ];
 
   return (
-    <section className="w-full flex flex-col md:flex-row gap-12" id="faq">
+    <section className="w-full flex flex-col md:flex-row gap-12 scroll-mt-28" id="faq">
       <div className="md:w-1/3 flex flex-col gap-4">
         <span className="inline-block bg-neo-black text-neo-white px-4 py-2 font-bold uppercase w-fit brutal-border">Questions?</span>
         <h2 className="font-display font-black text-5xl md:text-6xl uppercase tracking-tighter">
